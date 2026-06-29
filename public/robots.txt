@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /agent/
+Disallow: /api/
+
+Sitemap: https://primeproperty.id/sitemap.xml
